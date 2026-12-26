@@ -61,3 +61,7 @@
 
 - 当前实现基于 `captureVisibleTab`，仅能截取“当前可视区域”内元素。若元素超出可视区域，请先滚动到可见后再点击。
 - 某些受限页面（如 Chrome Web Store、`chrome://` 页面）不允许执行内容脚本，属于浏览器安全限制。
+
+## 许可证 / License
+
+[MITNC-1.0](LICENSE)（源码可用，非 OSI 认可开源许可证）。第三方内容保留原授权，详见 [许可范围](LICENSE-SCOPE.md)。
