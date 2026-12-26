@@ -64,4 +64,4 @@
 
 ## 许可证 / License
 
-[MITNC-1.0](LICENSE)（源码可用，非 OSI 认可开源许可证）。第三方内容保留原授权，详见 [许可范围](LICENSE-SCOPE.md)。
+[MITNC-1.1](LICENSE)（源码可用，非 OSI 认可开源许可证）。第三方内容保留原授权，详见 [许可范围](LICENSE-SCOPE.md)。
